@@ -1,0 +1,11 @@
+[tool.poetry]
+name = "password-check"
+version = "0.1.0"
+description = "Detect reused passwords per user"
+authors = ["Generated"]
+
+[tool.poetry.dependencies]
+python = ">=3.8"
+
+[tool.poetry.dev-dependencies]
+pytest = "^7.0"
